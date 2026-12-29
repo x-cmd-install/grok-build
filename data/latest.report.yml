@@ -1,6 +1,6 @@
 about:
-  description: ""
-  license: NOASSERTION
+  description: "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible."
+  license: Apache-2.0
   homepage: 
   head: 
   archived: false
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 0
-  watcher: 0
-  fork: 0
+  star: 28473
+  watcher: 255
+  fork: 5331
   release: 0
   contributor: 0
   pullRequest: 0
