@@ -25,11 +25,11 @@ x install grok-build
 ## 源代码
 
 - **上游仓库**: <https://github.com/xai-org/grok-build>
-- **许可证**: NOASSERTION
+- **许可证**: Apache-2.0
 
 ## 流行度
 
-- **Star**: 0 · **Fork**: 0 · **开放 issue**: 0 · **贡献者**: 0
+- **Star**: 28,473 · **Fork**: 5,331 · **开放 issue**: 0 · **贡献者**: 0
 
 ## 累计统计
 
