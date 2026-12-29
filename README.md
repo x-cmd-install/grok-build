@@ -25,11 +25,11 @@ Total: **1,768,691** lines of code across **4064** files in the top 5 languages.
 ## Source
 
 - **Upstream**: <https://github.com/xai-org/grok-build>
-- **License**: NOASSERTION
+- **License**: Apache-2.0
 
 ## Popularity
 
-- **Stars**: 0 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 0
+- **Stars**: 28,473 · **Forks**: 5,331 · **Open issues**: 0 · **Contributors**: 0
 
 ## Totals (cumulative)
 
